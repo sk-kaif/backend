@@ -1,0 +1,49 @@
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment Variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Build Outputs
+dist/
+build/
+*.log
+
+# Database
+*.db
+*.sqlite
+
+# IDE/Editor Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Backend Specific (Uploads, Logs)
+uploads/
+logs/
+*.pid
+
+# Frontend Specific (React)
+public/static/
+src/setupProxy.js  # Create React App proxy
+
+# MongoDB Dumps (if any)
+*.bson
+*.dump
+
+# Temporary Files
+tmp/
+temp/
